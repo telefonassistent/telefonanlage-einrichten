@@ -58,7 +58,9 @@ Modul **PBX > Objects > User > show**. Bei jedem Benutzer, der auf die Praxisnum
 <Number der Trunk Line><Rufnummer des Telefonassistenten>
 ```
 
-Beispiel: Trunk Line `8`, Assistent `0705115630XX` ergibt `80705115630XX`. Über das Präfix wählt die Anlage die Trunk Line zu Dr.wait, die Anrufe klingeln dann parallel beim Assistenten.
+Beispiel: Trunk Line `8`, Assistent `0705115630XX` ergibt `80705115630XX`. Über das Präfix wählt die Anlage die Trunk Line zu Dr.wait, die Anrufe gehen dann auch an den Assistenten.
+
+**Wichtig:** Ein Fork ohne Verzögerung klingelt gleichzeitig mit den Praxistelefonen. Der Assistent nimmt sofort ab, und die Praxistelefone hören auf zu klingeln. Sollen zuerst die Praxistelefone klingeln, braucht der Fork eine Verzögerung (**Delay**, in Sekunden). Diese wirkt nur bei Forks mit einem Mobility-Objekt, siehe [Edit Forks](https://wiki.innovaphone.com/index.php?title=Reference13r1:PBX/Objects/Edit_Forks). Fragen Sie dazu Ihren innovaphone-Partner.
 
 ## Ein- und ausschalten
 

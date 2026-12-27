@@ -6,7 +6,7 @@ Anleitungen, um den [KI-Telefonassistenten von Dr.wait](https://www.drwait.de/te
 
 **A. Weiterleitung auf die Dr.wait-Rufnummer.** Dr.wait stellt Ihnen eine eigene Rufnummer für den Assistenten bereit. Sie leiten Anrufe beim Telefonanbieter oder in der Cloud-Telefonanlage auf diese Nummer um. Keine Zugangsdaten, kein Eingriff in die Anlage.
 
-**B. Einbindung per SIP.** Ihre Telefonanlage meldet sich mit eigenen Zugangsdaten bei Dr.wait an und übergibt Anrufe direkt über das Internet. Die Anlage entscheidet, wann der Assistent übernimmt, zum Beispiel parallel, nach einer Wartezeit oder nur bei besetzt.
+**B. Einbindung per SIP.** Ihre Telefonanlage meldet sich mit eigenen Zugangsdaten bei Dr.wait an und übergibt Anrufe direkt über das Internet. Die Anlage entscheidet, wann der Assistent übernimmt, zum Beispiel sofort, nach einer Wartezeit oder nur bei besetzt.
 
 Beide Wege sind auch unter [Einrichtungsmöglichkeiten](https://www.drwait.de/d/docs/telefonassistent/einrichtung) beschrieben.
 
@@ -81,6 +81,18 @@ Der Telefonassistent sollte vorher unter [Einstellungen > Telefonassistent](http
 2. **Ziel** jeder Weiterleitung ist die Rufnummer des Telefonassistenten, also `sip:<Rufnummer>@drwait.sip.twilio.com`.
 3. **Rufnummer des Anrufers durchreichen.** Im SIP-Header `From` muss die Nummer des Patienten stehen, nicht die Praxisnummer und nicht der Benutzername. Nur dann kann der Assistent Patienten zuordnen, SMS senden und Rückrufnummern korrekt ablegen.
 4. **Codecs** G.711 a-law und G.711 u-law.
+
+## Wann der Assistent übernimmt
+
+- **Zuerst die Praxis (empfohlen, wenn Ihr Team selbst ans Telefon geht):** Leiten Sie Anrufe erst nach einer Wartezeit oder bei besetzt weiter.
+- **Immer der Assistent:** Leiten Sie Anrufe sofort weiter.
+- **Nicht parallel klingeln lassen:** Der Assistent nimmt sofort ab, und die Praxistelefone hören auf zu klingeln.
+
+Bei der Weiterleitung auf die Dr.wait-Rufnummer (Weg A) können Sie auch alle Anrufe sofort weiterleiten und in Dr.wait über die [Betriebszeiten](https://www.drwait.de/d/docs/telefonassistent#betriebszeiten) festlegen, wann zuerst die Praxis klingelt. Bei der [FRITZ!Box](fritzbox.md) stellen Sie das in der FRITZ!Box selbst ein.
+
+## Durchstellen zur Praxis
+
+Damit der Assistent Anrufe zum Praxisteam durchstellen oder zuerst die Praxis klingeln lassen kann, braucht er eine Rufnummer der Praxis, die **nicht selbst auf den Assistenten umgeleitet ist**, am besten eine eigene Durchwahl. Sonst landen durchgestellte Anrufe wieder beim Assistenten. Tragen Sie die Nummer unter [Einstellungen > Telefonassistent](https://app.drwait.de/s/ivr) als **Telefonnummer der Praxis** ein und testen Sie sie von einem Mobiltelefon. Mehr dazu: [Durchstellen zur Praxis](https://www.drwait.de/d/docs/telefonassistent#durchstellen-zur-praxis).
 
 ## Vor und nach der Einrichtung
 

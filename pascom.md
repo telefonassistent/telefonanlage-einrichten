@@ -43,6 +43,8 @@ Einbindung per SIP (Weg B). In pascom wird Dr.wait als generisches SIP-Amt angel
 
 **Benutzerliste**, den Benutzer bzw. die Gruppe wählen, auf der Anrufe an die Praxisnummer klingeln, **Bearbeiten** und das Gerät `drwait-assistent` hinzufügen. **Speichern** und die Konfiguration mit dem grünen Pfeil **übernehmen**.
 
+**Wichtig:** Klingelt das Gerät gleichzeitig mit den Praxistelefonen, nimmt der Assistent sofort ab, und die Praxistelefone hören auf zu klingeln. Sollen zuerst die Praxistelefone klingeln, weisen Sie das Gerät nicht der Praxisgruppe zu. Leiten Sie Anrufe stattdessen nach dem Timeout des Teams an den Assistenten weiter, siehe [Teams anlegen](https://docs.pascom.net/setup/teams/configuration) und [Anrufverteilung mit Aktionen](https://docs.pascom.net/setup/acd/actions).
+
 ## Ein- und ausschalten
 
 Das Gerät `drwait-assistent` aus dem Benutzer bzw. der Gruppe entfernen oder wieder hinzufügen.

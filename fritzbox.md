@@ -41,7 +41,9 @@ Stift-Symbol an der neuen Rufnummer, dann **Rufnummernformat** und **Weitere Ein
 - Anrufe an: die Praxisnummer
 - Zielrufnummer: Rufnummer des Telefonassistenten, vollständig
 - Abgangsnummer: die neue Internetrufnummer
-- Art: **Sofort**, **Parallelruf** oder **Verzögert**
+- Art: **Verzögert** (zuerst klingeln die Praxistelefone, dann übernimmt der Assistent) oder **Sofort** (der Assistent nimmt jeden Anruf an)
+
+Nutzen Sie keinen **Parallelruf**: Der Assistent nimmt sofort ab, und die Praxistelefone hören auf zu klingeln. Die Betriebszeiten-Modi „zuerst Praxis klingeln“ und „außerhalb direkt zur Praxis“ in Dr.wait wirken bei der FRITZ!Box nicht. Ob zuerst die Praxis klingelt und zu welchen Zeiten der Assistent übernimmt, stellen Sie in der FRITZ!Box ein.
 
 Mit dem Schalter **Aktiv** schalten Sie den Assistenten später ein und aus.
 
