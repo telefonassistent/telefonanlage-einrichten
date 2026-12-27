@@ -35,10 +35,12 @@ Rufnummernformat ohne automatisch vorangestellte Landes- oder Ortsvorwahl.
 
 An der Stelle, an der der Assistent übernehmen soll, als Ziel die Rufnummer des Telefonassistenten über den neuen Provider eintragen:
 
-- als zusätzliches Mitglied einer Gruppe (parallel klingeln),
-- als Ziel bei Nichtannahme oder bei besetzt,
+- als Ziel bei Nichtannahme oder bei besetzt (empfohlen), dann klingeln zuerst die Praxistelefone,
+- als sofortiges Ziel, wenn der Assistent jeden Anruf annehmen soll,
 - als Taste in einem Sprachmenü,
 - als zeitgesteuertes Ziel außerhalb der Sprechzeiten.
+
+Lassen Sie den Assistenten nicht parallel zu den Praxistelefonen klingeln: Er nimmt sofort ab, und die Praxistelefone hören auf zu klingeln.
 
 Prüfen Sie, dass „Besetzt bei Besetzt“ (Busy on Busy) für die Praxisnummer aus ist, sonst erreicht ein zweiter Anrufer den Assistenten nicht.
 

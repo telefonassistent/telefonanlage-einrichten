@@ -57,10 +57,12 @@ Die Option `o` im `Dial`-Befehl übernimmt die Caller ID des ursprünglichen Anr
 
 Tragen Sie die Rufnummer des Telefonassistenten dort als Ziel ein, wo der Assistent übernehmen soll:
 
-- als zusätzliches Mitglied der Gruppe, auf der die Praxisnummer klingelt (parallel),
-- als Ziel bei Nichtannahme oder bei besetzt,
+- als Ziel bei Nichtannahme oder bei besetzt (empfohlen), dann klingeln zuerst die Praxistelefone,
+- als sofortiges Ziel, wenn der Assistent jeden Anruf annehmen soll,
 - als Taste im Sprachmenü,
 - als zeitgesteuertes Ziel außerhalb der Sprechzeiten.
+
+Lassen Sie den Assistenten nicht parallel zu den Praxistelefonen klingeln: Er nimmt sofort ab, und die Praxistelefone hören auf zu klingeln.
 
 Zum Ausschalten nehmen Sie dieses Ziel wieder heraus.
 

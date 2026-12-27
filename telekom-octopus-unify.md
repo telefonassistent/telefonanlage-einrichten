@@ -54,7 +54,7 @@ Erneut **Internet-Telefonie > Bearbeiten**, Haken bei **Dr.wait** setzen, **OK &
 | Richtung | Dr.wait |
 | Externes Ziel | Rufnummer des Telefonassistenten |
 
-**Übernehmen.** Der Assistent klingelt nun mit der Gruppe. Je nach Gruppentyp (parallel, linear, mit Verzögerung) übernimmt er sofort oder erst, wenn niemand abnimmt.
+**Übernehmen.** Der Assistent klingelt nun mit der Gruppe. Wählen Sie einen Gruppentyp, bei dem zuerst die Praxistelefone klingeln (linear oder mit Verzögerung). Bei einer parallelen Gruppe nimmt der Assistent sofort ab, und die Praxistelefone hören auf zu klingeln.
 
 ## 5. DSP für die Dr.wait-Richtung
 
